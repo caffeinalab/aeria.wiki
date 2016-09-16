@@ -2,7 +2,7 @@ Con AeriaOptions è possibile creare una pagina di opzioni (checkbox list) come 
 
 ---
 
-
+![https://s3-eu-west-1.amazonaws.com/aeria/aeriaoptions.png](AeriaOptions)
 
 ---
 
