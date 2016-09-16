@@ -50,4 +50,4 @@ AeriaType::register([
 
 ---
 
-[[https://codex.wordpress.org/Function_Reference/register_post_type|Go to Codex]]
+[Go To Codex](https://codex.wordpress.org/Function_Reference/register_post_type)
