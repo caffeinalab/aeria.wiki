@@ -1,1 +1,7 @@
-Extra Info
+## Icons
+
+Il metodo ```icon``` resituisce la URL assoluta dell'icona selezionata.
+
+Esempio: icon("television")
+
+![Aeria Icons](https://s3-eu-west-1.amazonaws.com/aeria/aeria_icons.jpg)
