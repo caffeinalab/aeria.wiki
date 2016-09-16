@@ -1,5 +1,3 @@
-====== AeriaMetabox ======
-
 Con AeriaMetabox è possibile definire ```metabox```
 
 ## Definizioni
