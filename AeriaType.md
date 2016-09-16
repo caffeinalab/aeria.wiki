@@ -1,5 +1,3 @@
-# AeriaType
-
 Con AeriaType è possibile definire ```custom post types```
 
 ## Definizioni
