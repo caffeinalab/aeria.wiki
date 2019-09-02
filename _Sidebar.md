@@ -23,6 +23,7 @@
 * [Actions]()
   * [Admin Enqueue Script](admin-enqueue-script)
   * [APIs](APIs)
+  * [Kernel](kernel)
   * [Render Engine](render-engine)
 * [Functions](functions_getting-started)
   * [Getting started](functions_getting-started)
