@@ -50,6 +50,7 @@ It is possible to update Aeria through Wordpress as any other Wordpress plugin.
 ## Actions
 * [Admin Enqueue Script](admin-enqueue-script)
 * [APIs](APIs)
+* [Kernel](kernel)
 * [Render Engine](render-engine)
 
 ## Functions
