@@ -25,7 +25,7 @@ It is possible to update Aeria through Wordpress as any other Wordpress plugin.
 
 
 ## Configuration
-* [Getting started](getting-started)
+* [Getting started](configuration_getting-started)
 * [Post type](post-type)
 * [Metabox](metabox)
 * [Taxonomy](taxonomy)
@@ -35,7 +35,7 @@ It is possible to update Aeria through Wordpress as any other Wordpress plugin.
 * [Options page](options-page)
 
 ## Fields
-* [Getting started](getting-started)
+* [Getting started](fields_getting-started)
 * [Text](text)
 * [Textarea](textarea)
 * [Wysiwyg](wysiwyg)
@@ -53,7 +53,7 @@ It is possible to update Aeria through Wordpress as any other Wordpress plugin.
 * [Render Engine](render-engine)
 
 ## Functions
-* [Getting started](getting-started)
+* [Getting started](functions_getting-started)
 * [get_aeria_fields](get_aeria_fields)
 * [get_aeria_field](get_aeria_field)
 * [get_aeria_metabox](get_aeria_metabox)
