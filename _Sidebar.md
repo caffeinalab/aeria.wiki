@@ -1,6 +1,6 @@
 * [Home](home)
 * [Configuration](configuration_getting-started)
-  * [Getting started](configuration/configuration_getting-started)
+  * [Getting started](configuration_getting-started)
   * [Post type](post-type)
   * [Metabox](metabox)
   * [Taxonomy](taxonomy)
