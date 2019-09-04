@@ -35,9 +35,9 @@ Our final settings page config looks like this:
     "name": "menuwithoptions",
     "spec": {
       "title": "General options",
-      "context": "normal",
       "parent": "aeria_options",
       "menu_slug": "general_options",
+      "capability": "manage_options",
       "parent_title": "Aeria",
       "fields": [
         {
