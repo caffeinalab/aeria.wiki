@@ -7,7 +7,7 @@
   * [Section](section)
   * [Router](router)
   * [Controller](controller)
-  * [Options page](options-page)
+  * [Options page](options)
 * [Fields](fields_getting-started)
   * [Getting started](fields_getting-started)
   * [Text](text)
