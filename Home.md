@@ -30,7 +30,7 @@ It is possible to update Aeria through Wordpress as any other Wordpress plugin.
 * [Metabox](metabox)
 * [Taxonomy](taxonomy)
 * [Section](section)
-* [Router](router)
+* [Router](route)
 * [Controller](controller)
 * [Options page](options)
 
