@@ -18,7 +18,7 @@ To do this, you just need to create a new config file. The 3 fields will be fill
 
 ## Specs
 
-Specs are really light this time: we just need to declare the namespace of our controller. Using our example controller from the [Route's wiki page](../configuration/route), we're gonna set `"namespace"` to `"BooksController"`.
+Specs are really light this time: we just need to declare the namespace of our controller. Using our example controller from the [Route's wiki page](../route), we're gonna set `"namespace"` to `"BooksController"`.
 
 Our config file is now ready and looks like this:
 
