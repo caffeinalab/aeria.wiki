@@ -5,7 +5,7 @@
   * [Metabox](metabox)
   * [Taxonomy](taxonomy)
   * [Section](section)
-  * [Router](router)
+  * [Router](route)
   * [Controller](controller)
   * [Options page](options)
 * [Fields](fields_getting-started)
