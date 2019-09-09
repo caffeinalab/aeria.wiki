@@ -14,7 +14,7 @@ The **switch** allows the user to toggle between an "OFF" state and an "ON" stat
 
 ## Options
 
-For the general settings fields, check the [getting started page](../fields/getting-started).
+For the general settings fields, check the [getting started page](fields_getting-started).
 
 Please note that setting this field to *required* will require it to be **true**. You can use it for agreements or confirmations.
 
