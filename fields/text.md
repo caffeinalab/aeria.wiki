@@ -17,7 +17,7 @@ The **text** field can input/output text on a single line. For longer texts, che
 
 ## Options
 
-For the general settings fields, check the [getting started page](../fields/getting-started).
+For the general settings fields, check the [getting started page](fields_getting-started).
 
 ### Custom options
 
