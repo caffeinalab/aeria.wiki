@@ -16,7 +16,7 @@ The **gallery** field allows you to input/output **multiple images**, selectable
 
 ## Options
 
-For the general option fields, check the [getting started page](../fields/getting-started).
+For the general option fields, check the [getting started page](fields_getting-started).
 
 ### Custom options
 
