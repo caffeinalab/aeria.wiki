@@ -17,7 +17,7 @@ The **TextArea** field is used to input/output multiple lines of text. For a sin
 
 ## Options
 
-For the general settings fields, check the [getting started page](../fields/getting-started).
+For the general settings fields, check the [getting started page](fields_getting-started).
 
 ### Custom options
 
