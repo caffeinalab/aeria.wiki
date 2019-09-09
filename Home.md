@@ -45,6 +45,10 @@ It is possible to update Aeria through Wordpress as any other Wordpress plugin.
 * [Gallery](gallery)
 * [Repeater](repeater)
 * [Sections](sections)
+* [Email](email)
+* [Hidden](hidden)
+* [Relation](relation)
+* [URL](url)
 * [Field validation](validators)
 
 ## Actions
