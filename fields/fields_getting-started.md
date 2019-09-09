@@ -42,3 +42,4 @@ While every type of field has its own specific settings, they all share a set of
 * [Hidden](hidden)
 * [Relation](relation)
 * [URL](url)
+* [Field validation](validators)
