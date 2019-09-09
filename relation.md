@@ -18,7 +18,7 @@ The **relation** makes choosing other posts as field possible. Just specify the 
 
 ## Options
 
-For the general settings fields, check the [getting started page](../fields/getting-started).
+For the general settings fields, check the [getting started page](fields_getting-started).
 
 ### Custom options
 
