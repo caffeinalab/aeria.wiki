@@ -35,3 +35,4 @@
   * [get_aeria_field](get_aeria_field)
   * [get_aeria_metabox](get_aeria_metabox)
   * [get_aeria_options](get_aeria_options)
+  * [save_aeria_fields](save_aeria_fields)
