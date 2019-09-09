@@ -1,3 +1,7 @@
+
+> ⚠️ **Warning**: This page refers to Aeria v1, therefore the informations in it are deprecated and will not work on Aeria v3.
+
+
 Con AeriaColumns è possibile aggiungere/rimuovere colonne dalle views backend di wordpress.
 
 ## Definizioni

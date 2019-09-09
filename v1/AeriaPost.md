@@ -1,3 +1,5 @@
+> ⚠️ **Warning**: This page refers to Aeria v1, therefore the informations in it are deprecated and will not work on Aeria v3.
+
 Con AeriaPost è possibile ottenere lo schema completo di un ```post```
 
 ## Esempio di utilizzo

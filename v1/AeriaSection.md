@@ -1,3 +1,5 @@
+> ⚠️ **Warning**: This page refers to Aeria v1, therefore the informations in it are deprecated and will not work on Aeria v3.
+
 Con AeriaSection è possibile abilitare il ```visual editor``` in un post type del backoffice.
 Il sistema permette di creare un sistema dinamico di sezioni (amministrabili) compatibili con le esigenze del layout di progetto.
 

@@ -1,3 +1,5 @@
+> ⚠️ **Warning**: This page refers to Aeria v1, therefore the informations in it are deprecated and will not work on Aeria v3.
+
 Con AeriaOptions è possibile creare una pagina di opzioni (checkbox list) come sottovoce del menu `Settings`
 
 ---
