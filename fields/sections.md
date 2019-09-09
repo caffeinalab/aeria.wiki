@@ -12,11 +12,11 @@
 }
 ```
 
-The **sections** field can contain one or more sections. To know more about how to declare sections, check their [configuration wiki page](../configuration/section).
+The **sections** field can contain one or more sections. To know more about how to declare sections, check their [configuration wiki page](section).
 
 ## Options
 
-For the general option fields, check the [getting started page](../fields/getting-started).
+For the general option fields, check the [getting started page](fields_getting-started).
 
 ### Custom options
 
