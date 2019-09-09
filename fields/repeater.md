@@ -36,7 +36,7 @@ The **repeater** field allows you to repeat a field multiple times; the user is 
 
 ## Options
 
-For the general option fields, check the [getting started page](../fields/getting-started).
+For the general option fields, check the [getting started page](fields_getting-started).
 
 ### Custom options
 
