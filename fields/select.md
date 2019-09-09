@@ -26,7 +26,7 @@ The **select** field makes the user choose between its options.
 
 ## Options
 
-For the general settings fields, check the [getting started page](../fields/getting-started).
+For the general settings fields, check the [getting started page](fields_getting-started).
 
 ### Custom options
 
