@@ -16,7 +16,7 @@ The **hidden** field can contain data you might need in the backend, but don't w
 
 ## Options
 
-For the general settings fields, check the [getting started page](../fields/getting-started).
+For the general settings fields, check the [getting started page](fields_getting-started).
 
 ## Filters
 
