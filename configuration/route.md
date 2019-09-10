@@ -49,6 +49,8 @@ Now that we've created our controller, we just need to declare a configuration f
 }
 ```
 
+If you want to leave this configuration disabled for now, you can add `"enabled": false` to these fields.
+
 ## Specs
 
 Now, we need to declare the route's specs. Routes need 3 fields:

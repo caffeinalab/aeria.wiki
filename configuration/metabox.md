@@ -17,6 +17,8 @@ First, we set Aeria's 3 required fields:
 
 ```
 
+If you want to leave this configuration disabled for now, you can add `"enabled": false` to these fields.
+
 ## Specs
 
 Now that we've defined the basic informations about the metabox, we need to add some informations about what we need.

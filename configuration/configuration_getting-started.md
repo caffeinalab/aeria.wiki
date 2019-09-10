@@ -7,6 +7,8 @@ Each of your configuration files must contain Aeria's 3 required fields:
 * `"kind"` defines the type of configuration: there are 7 possible types of configuration files. Check the [Kinds of configuration files](#kinds-of-configuration-files) 
 * `"spec"` defines the specific configurations for the object. Its fields are different based on the kind of configuration. Check the specific configuration article to know more.
 
+Since the release `1.0.2` of Aeria, you can include a fourth attribute: `enabled`, a boolean, containing `false` if the configuration file has to be skipped. By default it is true. 
+
 
 
 ## Kinds of configuration files

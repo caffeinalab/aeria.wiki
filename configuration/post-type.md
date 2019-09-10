@@ -6,6 +6,8 @@ Aeria makes declaring new post types a breeze. No need to edit your `functions.p
 - `"kind"` defines the type of configuration: we're gonna set it to "post-type" this time.
 - `"spec"` defines the [specific configurations](#specs) for the object.
 
+If you want to leave this configuration disabled for now, you can add `"enabled": false` to these fields.
+
 ## Specs 
 
 The available specs are the ones available in Wordpress' `register_post_type()` function, [you can check its reference here](https://developer.wordpress.org/reference/functions/register_post_type/).

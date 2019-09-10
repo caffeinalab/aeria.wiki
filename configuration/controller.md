@@ -16,6 +16,8 @@ To do this, you just need to create a new config file. The 3 fields will be fill
 }
 ```
 
+If you want to leave this configuration disabled for now, you can add `"enabled": false` to these fields.
+
 ## Specs
 
 Specs are really light this time: we just need to declare the namespace of our controller. Using our example controller from the [Route's wiki page](../route), we're gonna set `"namespace"` to `"BooksController"`.

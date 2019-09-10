@@ -15,6 +15,8 @@ Like everywhere, we have three main fields available:
   }
 ```
 
+If you want to leave this configuration disabled for now, you can add `"enabled": false` to these fields.
+
 ## Specs
 
 The available specs are:

@@ -16,6 +16,8 @@ Let's define Aeria's 3 main fields:
 }
 ```
 
+If you want to leave this configuration disabled for now, you can add `"enabled": false` to these fields.
+
 ## Specs
 
 Now let's specify where we want the taxonomy to be used, and the arguments for it.

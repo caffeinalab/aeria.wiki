@@ -18,7 +18,7 @@ We'll declare our 3 required fields:
 }
  ```
 
-
+If you want to leave this configuration disabled for now, you can add `"enabled": false` to these fields.
 
 ## Specs
 
