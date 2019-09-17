@@ -17,6 +17,8 @@
   * [Select](select)
   * [Picture](picture)
   * [Gallery](gallery)
+  * [Date](date)
+  * [DateRange](daterange)
   * [Repeater](repeater)
   * [Sections](sections)
   * [Email](email)
