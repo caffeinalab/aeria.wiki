@@ -36,6 +36,8 @@ While every type of field has its own specific settings, they all share a set of
 * [Select](select)
 * [Picture](picture)
 * [Gallery](gallery)
+* [Date](date)
+* [DateRange](daterange)
 * [Repeater](repeater)
 * [Sections](sections)
 * [Email](email)
