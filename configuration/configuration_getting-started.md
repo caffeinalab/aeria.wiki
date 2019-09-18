@@ -15,12 +15,12 @@ Since the release `1.0.2` of Aeria, you can include a fourth attribute: `enabled
 
 Aeria currently supports 7 types of configuration files:
 
-* `post-type` declares a [new post type](../configuration/post-type).
-* `taxonomy` declares a new [taxonomy](../configuration/taxonomy). 
-* `meta` declares a new [metabox](../configuration/metabox).
-* `section` declares a new type of [section](../configuration/section) available in the metaboxes.
-* `controller` declares a new [controller](../configuration/controller).
-* `route` declares a new [API route](../configuration/route).
-* `options` declares a new [options page](../configuration/options).
+* `post-type` declares a [new post type](post-type).
+* `taxonomy` declares a new [taxonomy](taxonomy). 
+* `meta` declares a new [metabox](metabox).
+* `section` declares a new type of [section](section) available in the metaboxes.
+* `controller` declares a new [controller](controller).
+* `route` declares a new [API route](route).
+* `options` declares a new [options page](options).
 
 Please note that no other kind of configuration file is currently supported, and declaring something else will result in an error.
