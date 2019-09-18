@@ -1,6 +1,6 @@
 # Fields
 
-Aeria fields are a beautiful way to input and output data from your website. You can put them in [metaboxes](../configuration/metabox), [sections](../configuration/section) and [settings pages](../configuration/options): the way of creating them is always the same.
+Aeria fields are a beautiful way to input and output data from your website. You can put them in [metaboxes](metabox), [sections](section) and [settings pages](options): the way of creating them is always the same.
 
 ## General options
 
