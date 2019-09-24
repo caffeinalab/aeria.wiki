@@ -45,6 +45,7 @@ It is possible to update Aeria through WordPress as any other WordPress plugin.
 * [Gallery](gallery)
 * [Date](date)
 * [DateRange](daterange)
+* [Maps](maps)
 * [Repeater](repeater)
 * [Sections](sections)
 * [Email](email)
