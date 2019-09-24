@@ -19,6 +19,7 @@
   * [Gallery](gallery)
   * [Date](date)
   * [DateRange](daterange)
+  * [Maps](maps)
   * [Repeater](repeater)
   * [Sections](sections)
   * [Email](email)
