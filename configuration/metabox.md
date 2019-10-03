@@ -27,6 +27,7 @@ First, let's specify a title, a post type and a context:
 
 * We'll set our `"title"` to *"Book informations"*.
 * `"post_type"` specifies the post types where our metabox will appear. *Default: `"post"`*
+* `"templates"` specifies the page templates where our metabox will appear.
 * `"context"` defines where the metabox will appear. We have three options for this one:
   * `"normal"`
   * `"side"`
