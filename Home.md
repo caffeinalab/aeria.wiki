@@ -51,6 +51,7 @@ It is possible to update Aeria through WordPress as any other WordPress plugin.
 * [Email](email)
 * [Hidden](hidden)
 * [Relation](relation)
+* [Post Types](post_types)
 * [URL](url)
 * [Field validation](validators)
 

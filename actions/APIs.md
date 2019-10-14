@@ -47,8 +47,25 @@ http://[your_wp_installation_link]/wp-json/aeria/taxonomies
 
 The available parameters are:
 
-- `s`, representing the searched value.
-- `post_type`, specifying the related post type.
+* `s`, representing the searched value.
+* `post_type`, specifying the related post type.
+
+## Terms
+
+To get a list of terms, you can use:
+
+```
+http://[your_wp_installation_link]/wp-json/aeria/terms
+```
+
+The available parameters are:
+
+* `s`, representing the searched value.
+* `taxonomy`, specifying the taxonomy of terms you want (default is `category`).
+* `hide_empty`, Whether to hide terms not assigned to any posts (default `true`).
+*  `sender`: this manipulates the API's response. Right now, 2 options are available:
+  * `"SelectOptions"` which only returns `ID` and `name`
+  * _anything else_ returns the full response.
 
 ## Validate
 
