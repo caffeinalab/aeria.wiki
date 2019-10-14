@@ -26,6 +26,7 @@
   * [Hidden](hidden)
   * [Relation](relation)
   * [Post Types](post_types)
+  * [Terms](terms)
   * [URL](url)
   * [Field validation](validators)
 * [Actions]()
