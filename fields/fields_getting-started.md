@@ -44,5 +44,7 @@ While every type of field has its own specific settings, they all share a set of
 * [Text](text)
 * [Textarea](textarea)
 * [Wysiwyg](wysiwyg)
+* [Post Types](post_types)
+* [Terms](terms)
 * [URL](url)
 * [Field validation](validators)
