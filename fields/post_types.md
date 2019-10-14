@@ -9,7 +9,7 @@
 },
 ```
 
-The **post_types** field allow you to create a [select field](select) with all post types available like optionsmakes choosing other posts as field possible.
+The **post_types** field allow you to create a [select field](select) with all post types available.
 
 ## Options
 
