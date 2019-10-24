@@ -8,6 +8,7 @@
   "label": "label",
   "description": "description",
   "ctaLabel": "Add image",
+  "get_sizes": ["thumbnail", "full"],
   "required": true
 }
 ```
@@ -23,6 +24,7 @@ For the general option fields, check the [getting started page](fields_getting-s
 The picture field has an additional option:
 
 * `"ctaLabel"` defines the Call To Action for the field's editing mode.
+* `"get_sizes"` defines the image size that you want to get. The default one is the result of [get_intermediate_image_sizes](https://codex.wordpress.org/Function_Reference/get_intermediate_image_sizes)
 
 ## Filters
 
