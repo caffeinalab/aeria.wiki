@@ -85,9 +85,7 @@ Finally, we'll add a picture field for the reader's picture of the book.
   "description": "You can upload a photo of the book here.",
   "size": "full",
   "required":false,
-  "ui":{
-    "cta": "Insert book photo"
-  }
+  "ctaLabel": "Insert book photo"
 ```
 
 
@@ -126,10 +124,8 @@ Our section configuration is now ready, and looks like this:
             "label": "Book photo",
             "description": "You can upload a photo of the book here.",
             "size": "full",
-            "required":false,
-            "ui":{
-                "cta": "Insert book photo"
-            }
+            "required": false,
+            "ctaLabel": "Insert book photo"
         }
       ]
     },

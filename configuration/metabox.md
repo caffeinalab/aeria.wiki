@@ -104,9 +104,7 @@ Finally, we want to insert the book cover inside the post. Let's declare a pictu
   "description": "Insert the book's cover",
   "size": "full",
   "required": true,
-  "ui": {
-    "cta": "Insert cover"
-  }
+  "ctaLabel": "Insert cover"
 ```
 
 The only difference here is the definition of the field's call to action, `"cta:"`.  
@@ -151,9 +149,7 @@ Now that we've defined the fields, our config file looks like this:
                 "description": "Insert the book's cover",
                 "size": "full",
                 "required": true,
-                "ui": {
-                  "cta": "Insert cover"
-                }
+                "ctaLabel": "Insert cover"
               } 
         ]
       },
