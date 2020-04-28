@@ -33,6 +33,8 @@
   * [URL](url)
   * [Wysiwyg](wysiwyg)
   * [Field validation](validators)
+* [Filters]()
+  * [Aeria filters](filters)
 * [Actions]()
   * [Admin Enqueue Script](admin-enqueue-script)
   * [APIs](APIs)
