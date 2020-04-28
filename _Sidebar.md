@@ -33,9 +33,9 @@
   * [URL](url)
   * [Wysiwyg](wysiwyg)
   * [Field validation](validators)
-* [Filters]()
+* [Filters](filters)
   * [Aeria filters](filters)
-* [Actions]()
+* Actions
   * [Admin Enqueue Script](admin-enqueue-script)
   * [APIs](APIs)
   * [Kernel](kernel)
