@@ -1,6 +1,6 @@
 # Filters
 
-You can use this set of filter to manipulate data in aeria.
+Want to manipulate fields while you're saving or fetching them? Aeria keeps you covered. You can filter fields while saving them, or getting them.
 
 ## Add template for render engine
 
@@ -52,6 +52,11 @@ It allows to manipulate a field configuration retrieved by its id and context (e
 
 It allows to manipulate a value before it is saved.
 
+```php
+add_filter("aeria_set_metaexample-input-textarea", function ($value, $config){
+  return "I have hijacked this field's value!";
+}, 10, 2);
+```
 
 ## Manipulate admin data
 
@@ -76,6 +81,12 @@ It allows to manipulate a field value retrieved before it is returned.
 ### `aeria_get_` + contextID + fieldID
 
 It allows to manipulate a field value retrieved by its id and context (e.g. aeria-meta-METAID-FIELDID) before it is passed to the interface.
+
+```php
+add_filter("aeria_get_metaexample-input-textarea", function ($value, $config){
+  return $value."edited";
+}, 10, 2);
+```
 
 #### Manipulate value by field type
 
