@@ -60,6 +60,9 @@ It is possible to update Aeria through WordPress as any other WordPress plugin.
 * [Wysiwyg](wysiwyg)
 * [Field validation](validators)
 
+## Filters
+* [Aeria filters](filters)
+
 ## Actions
 * [Admin Enqueue Script](admin-enqueue-script)
 * [APIs](APIs)
@@ -73,5 +76,3 @@ It is possible to update Aeria through WordPress as any other WordPress plugin.
 * [get_aeria_metabox](get_aeria_metabox)
 * [get_aeria_options](get_aeria_options)
 
-## Filters
-* [Aeria filters](filters)
