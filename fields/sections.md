@@ -14,6 +14,8 @@
 
 The **sections** field can contain one or more sections. To know more about how to declare sections, check their [configuration wiki page](section).
 
+NOTICE: If a section doesn't have declared an `accepts` param or it is empty, it will be skipped.
+
 ## Options
 
 For the general option fields, check the [getting started page](fields_getting-started).
