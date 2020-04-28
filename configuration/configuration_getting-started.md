@@ -24,3 +24,25 @@ Aeria currently supports 7 types of configuration files:
 * `options` declares a new [options page](options).
 
 Please note that no other kind of configuration file is currently supported, and declaring something else will result in an error.
+
+
+## PHP version
+
+```php
+<?php
+return [
+  "name" => "sample_extension",
+  "spec" => [],
+  "kind" => "extension"
+]
+```
+
+## JSON version
+
+```json
+{
+  "name": "sample_extension",
+  "spec": {},
+  "kind": "extension"
+}
+```
