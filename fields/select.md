@@ -58,7 +58,8 @@ You can filter the field's fetched value by calling WordPress' add_filter with t
   },
   "ajax": {
     "post_type": "book",
-    "endpoint": "/wp-json/aeria/search"
+    "endpoint": "/wp-json/aeria/search",
+    "appendValueToEndpoint": false
   },
   "size": "half",
   "required": true
@@ -82,6 +83,7 @@ The select field has several additional settings:
 - `"dependsOn"` defines a related field that you want to use to get a parameter for the ajax call and accepts:
   - `"id"` is the field id
   - `"key"` is the key to use in the ajax call
+  - `"appendValueToEndpoint"` if `true` append value of this field dynamically on `change` to `"endpoint"`
 
 ## Filters
 
